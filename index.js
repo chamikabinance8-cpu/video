@@ -20,7 +20,7 @@ process.on('unhandledRejection', (reason, promise) => {
 const client = new Client({
     authStrategy: new LocalAuth(),
     puppeteer: {
-        executablePath: '/usr/bin/chromium-browser',
+        // ගැටලුව ඇති කළ executablePath ඉවත් කර ඇත.
         headless: true,
         args: [
             '--no-sandbox', 
